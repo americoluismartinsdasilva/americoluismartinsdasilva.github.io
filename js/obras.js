@@ -1476,6 +1476,39 @@ window.OBRAS = [
  },
  {
   "n": 114,
+  "id": "l234",
+  "titulo": "Un'odissea nei mari orientali (Le avventure di Pedro Duarte e Allaji Vol. 1)",
+  "cat": "romance",
+  "lang": "it",
+  "original": "Uma Odisseia pelos Mares Orientais",
+  "asin": "B0HV9RZJ2C",
+  "ano": 2026,
+  "img": "234.jpg"
+ },
+ {
+  "n": 115,
+  "id": "l235",
+  "titulo": "Una odisea por los mares orientales (Las aventuras de Pedro Duarte y Allaji nº 1)",
+  "cat": "romance",
+  "lang": "es",
+  "original": "Uma Odisseia pelos Mares Orientais",
+  "asin": "B0HV9RLZVS",
+  "ano": 2026,
+  "img": "235.jpg"
+ },
+ {
+  "n": 116,
+  "id": "l236",
+  "titulo": "Une odyssée à travers les mers orientales (Les Aventures de Pedro Duarte et Allaji t. 1)",
+  "cat": "romance",
+  "lang": "fr",
+  "original": "Uma Odisseia pelos Mares Orientais",
+  "asin": "B0HV973SLT",
+  "ano": 2026,
+  "img": "236.jpg"
+ },
+ {
+  "n": 117,
   "titulo": "O RESGATE DE ALAJI",
   "cat": "romance",
   "lang": "pt",
@@ -1491,7 +1524,7 @@ window.OBRAS = [
   "id": "l003"
  },
  {
-  "n": 115,
+  "n": 118,
   "titulo": "THE RESCUE OF ALLAJI",
   "cat": "romance",
   "lang": "en",
@@ -1507,7 +1540,7 @@ window.OBRAS = [
   "id": "l070"
  },
  {
-  "n": 116,
+  "n": 119,
   "id": "l208",
   "titulo": "Il salvataggio di Allaji (Le avventure di Pedro Duarte e Allaji)",
   "cat": "romance",
@@ -1518,7 +1551,7 @@ window.OBRAS = [
   "img": "208.jpg"
  },
  {
-  "n": 117,
+  "n": 120,
   "id": "l209",
   "titulo": "El rescate de Allaji (serie Las aventuras de Pedro Duarte y Allaji, libro 2)",
   "cat": "romance",
@@ -1529,7 +1562,7 @@ window.OBRAS = [
   "img": "209.jpg"
  },
  {
-  "n": 118,
+  "n": 121,
   "id": "l210",
   "titulo": "Die Rettung von Allaji (Die Abenteuer von Pedro Duarte und Allaji)",
   "cat": "romance",
@@ -1540,7 +1573,7 @@ window.OBRAS = [
   "img": "210.jpg"
  },
  {
-  "n": 119,
+  "n": 122,
   "titulo": "A SAGA DE BARTOLOMEU BRASILEIRO",
   "cat": "romance",
   "lang": "pt",
@@ -1557,7 +1590,7 @@ window.OBRAS = [
   "destaque": true
  },
  {
-  "n": 120,
+  "n": 123,
   "titulo": "THE SAGA OF BARTOLOMEU BRASILEIRO - Book 1",
   "cat": "romance",
   "lang": "en",
@@ -1573,7 +1606,7 @@ window.OBRAS = [
   "id": "l074"
  },
  {
-  "n": 121,
+  "n": 124,
   "titulo": "LA SAGA DE BARTOLOMEU BRASILEIRO - Libro 1 (Las aventuras de Bartolomeu Brasileiro)",
   "cat": "romance",
   "lang": "es",
@@ -1587,7 +1620,7 @@ window.OBRAS = [
   "id": "l098"
  },
  {
-  "n": 122,
+  "n": 125,
   "titulo": "DIE SAGA DES BARTOLOMEU BRASILEIRO - Band 1 (Die Abenteuer von Bartolomeu Brasileiro)",
   "cat": "romance",
   "lang": "de",
@@ -1601,7 +1634,7 @@ window.OBRAS = [
   "id": "l099"
  },
  {
-  "n": 123,
+  "n": 126,
   "titulo": "La saga di Bartolomeu Brasileiro - Libro 1 (Le avventure di Bartolomeu Brasileiro)",
   "cat": "romance",
   "lang": "it",
@@ -1614,7 +1647,7 @@ window.OBRAS = [
   "id": "l132"
  },
  {
-  "n": 124,
+  "n": 127,
   "titulo": "LA SAGA DE BARTOLOMEU BRASILEIRO - TOME 1 (LES AVENTURES DE BARTOLOMEU BRASILEIRO)",
   "cat": "romance",
   "lang": "fr",
@@ -1627,7 +1660,7 @@ window.OBRAS = [
   "id": "l116"
  },
  {
-  "n": 125,
+  "n": 128,
   "titulo": "BARTOLOMEU BRASILEIRO, O BUCANEIRO",
   "cat": "romance",
   "lang": "pt",
@@ -1643,7 +1676,7 @@ window.OBRAS = [
   "id": "l005"
  },
  {
-  "n": 126,
+  "n": 129,
   "titulo": "BARTOLOMEU BRASILEIRO, THE BUCCANNER - Book 2",
   "cat": "romance",
   "lang": "en",
@@ -1659,7 +1692,7 @@ window.OBRAS = [
   "id": "l075"
  },
  {
-  "n": 127,
+  "n": 130,
   "titulo": "BARTOLOMEU BRASILEIRO, EL BUCANERO - LIBRO 2 (Las aventuras de Bartolomeu Brasileiro)",
   "cat": "romance",
   "lang": "es",
@@ -1673,7 +1706,7 @@ window.OBRAS = [
   "id": "l097"
  },
  {
-  "n": 128,
+  "n": 131,
   "titulo": "BARTOLOMEU BRASILEIRO, DER BUKANIER - BAND 2 (Die Abenteuer von Bartolomeu Brasileiro)",
   "cat": "romance",
   "lang": "de",
@@ -1687,7 +1720,7 @@ window.OBRAS = [
   "id": "l103"
  },
  {
-  "n": 129,
+  "n": 132,
   "titulo": "Bartolomeu Brasileiro, il bucaniere - Libro 2 (Le avventure di Bartolomeu Brasileiro)",
   "cat": "romance",
   "lang": "it",
@@ -1700,7 +1733,7 @@ window.OBRAS = [
   "id": "l126"
  },
  {
-  "n": 130,
+  "n": 133,
   "titulo": "BARTOLOMEU BRASILEIRO, LE BOUCANIER - TOME 2 (LES AVENTURES DE BARTOLOMEU BRASILEIRO)",
   "cat": "romance",
   "lang": "fr",
@@ -1713,7 +1746,7 @@ window.OBRAS = [
   "id": "l115"
  },
  {
-  "n": 131,
+  "n": 134,
   "titulo": "O IMIGRANTE PORTUGUÊS",
   "cat": "romance",
   "lang": "pt",
@@ -1729,7 +1762,7 @@ window.OBRAS = [
   "destaque": true
  },
  {
-  "n": 132,
+  "n": 135,
   "titulo": "THE PORTUGUESE IMMIGRANT: Adventures and Misadventures of a Foreigner in Old Lapa",
   "cat": "romance",
   "lang": "en",
@@ -1744,7 +1777,7 @@ window.OBRAS = [
   "id": "l078"
  },
  {
-  "n": 133,
+  "n": 136,
   "titulo": "EL INMIGRANTE PORTUGUÉS",
   "cat": "romance",
   "lang": "es",
@@ -1757,7 +1790,7 @@ window.OBRAS = [
   "id": "l096"
  },
  {
-  "n": 134,
+  "n": 137,
   "titulo": "Der portugiesische Immigrant",
   "cat": "romance",
   "lang": "de",
@@ -1770,7 +1803,7 @@ window.OBRAS = [
   "id": "l102"
  },
  {
-  "n": 135,
+  "n": 138,
   "titulo": "L'IMMIGRANT PORTUGAIS",
   "cat": "romance",
   "lang": "fr",
@@ -1783,7 +1816,7 @@ window.OBRAS = [
   "id": "l114"
  },
  {
-  "n": 136,
+  "n": 139,
   "titulo": "L'immigrato portoghese",
   "cat": "romance",
   "lang": "it",
@@ -1796,7 +1829,7 @@ window.OBRAS = [
   "id": "l127"
  },
  {
-  "n": 137,
+  "n": 140,
   "titulo": "MADAME AMÁLIA BOTELHO, O AVIADOR E O MALANDRO: Venturas e Desventuras de um Estrangeiro na Antiga Lapa – LIVRO 2",
   "cat": "romance",
   "lang": "pt",
@@ -1808,7 +1841,7 @@ window.OBRAS = [
   "destaque": true
  },
  {
-  "n": 138,
+  "n": 141,
   "titulo": "Madame Amália Botelho, the Aviator, and the Rogue (Adventures and Misadventures of a Foreigner in Old Lapa Book 2)",
   "cat": "romance",
   "lang": "en",
@@ -1819,7 +1852,7 @@ window.OBRAS = [
   "id": "l153"
  },
  {
-  "n": 139,
+  "n": 142,
   "id": "l211",
   "titulo": "Madame Amália Botelho, l'aviateur et le malandro (Aventures et mésaventures d'un étranger dans l'ancienne Lapa t. 2)",
   "cat": "romance",
@@ -1830,7 +1863,7 @@ window.OBRAS = [
   "img": "211.jpg"
  },
  {
-  "n": 140,
+  "n": 143,
   "id": "l212",
   "titulo": "Madame Amália Botelho, el aviador y el malandro (Venturas y desventuras de un extranjero en la antigua Lapa nº 2)",
   "cat": "romance",
@@ -1841,7 +1874,7 @@ window.OBRAS = [
   "img": "212.jpg"
  },
  {
-  "n": 141,
+  "n": 144,
   "id": "l213",
   "titulo": "Madame Amália Botelho, der Flieger und der Gauner (Abenteuer und Missgeschicke eines Fremden im alten Lapa 2)",
   "cat": "romance",
@@ -1852,7 +1885,7 @@ window.OBRAS = [
   "img": "213.jpg"
  },
  {
-  "n": 142,
+  "n": 145,
   "id": "l214",
   "titulo": "Madame Amália Botelho, l'aviatore e il malandro (Avventure e disavventure di uno straniero nell'antica Lapa Vol. 2)",
   "cat": "romance",
@@ -1863,7 +1896,7 @@ window.OBRAS = [
   "img": "214.jpg"
  },
  {
-  "n": 143,
+  "n": 146,
   "titulo": "O DESCONHECIDO CAVALEIRO DA ORDEM DE CRISTO: VIAJANDO NUMA CARAVELA PELO MAR TENEBROSO",
   "cat": "romance",
   "lang": "pt",
@@ -1880,7 +1913,7 @@ window.OBRAS = [
   "destaque": true
  },
  {
-  "n": 144,
+  "n": 147,
   "titulo": "THE UNKNOWN KNIGHT OF THE ORDER OF CHRIST - Book 1: TRAVELING ON A CARAVEL THROUGH THE TENEBROUS SEA",
   "cat": "romance",
   "lang": "en",
@@ -1897,7 +1930,7 @@ window.OBRAS = [
   "id": "l080"
  },
  {
-  "n": 145,
+  "n": 148,
   "titulo": "EL CABALLERO DESCONOCIDO DE LA ORDEN DE CRISTO - Libro 1 de la serie Las aventuras de un caballero legendario de la Orden de Cristo",
   "cat": "romance",
   "lang": "es",
@@ -1911,7 +1944,7 @@ window.OBRAS = [
   "id": "l095"
  },
  {
-  "n": 146,
+  "n": 149,
   "titulo": "DER UNBEKANNTE RITTER DES CHRISTUSORDENS – Band 1 (Die Abenteuer eines legendären Ritters des Christusordens)",
   "cat": "romance",
   "lang": "de",
@@ -1925,7 +1958,7 @@ window.OBRAS = [
   "id": "l107"
  },
  {
-  "n": 147,
+  "n": 150,
   "titulo": "Il cavaliere sconosciuto dell'Ordine di Cristo - Libro 1 (Le avventure di un leggendario cavaliere dell'Ordine di Cristo)",
   "cat": "romance",
   "lang": "it",
@@ -1939,7 +1972,7 @@ window.OBRAS = [
   "id": "l128"
  },
  {
-  "n": 148,
+  "n": 151,
   "id": "l215",
   "titulo": "Le chevalier inconnu de l'Ordre du Christ (Les aventures d'un légendaire chevalier de l'Ordre du Christ)",
   "cat": "romance",
@@ -1950,7 +1983,7 @@ window.OBRAS = [
   "img": "215.jpg"
  },
  {
-  "n": 149,
+  "n": 152,
   "titulo": "UM CONTINENTE LONGE DEMAIS: VIAJANDO NUMA CARAVELA PELA COSTA AFRICANA",
   "cat": "romance",
   "lang": "pt",
@@ -1966,7 +1999,7 @@ window.OBRAS = [
   "id": "l011"
  },
  {
-  "n": 150,
+  "n": 153,
   "titulo": "A CONTINENT TOO FAR - BOOK 2: TRAVELING ON A CARAVEL ALONG THE AFRICAN COAST",
   "cat": "romance",
   "lang": "en",
@@ -1983,7 +2016,7 @@ window.OBRAS = [
   "id": "l082"
  },
  {
-  "n": 151,
+  "n": 154,
   "titulo": "EIN ZU FERNER KONTINENT - BAND 2 (Die Abenteuer eines legendären Ritters des Christusordens)",
   "cat": "romance",
   "lang": "de",
@@ -1997,7 +2030,7 @@ window.OBRAS = [
   "id": "l105"
  },
  {
-  "n": 152,
+  "n": 155,
   "titulo": "UN CONTINENT TROP LOINTAIN - TOME 2 (Les aventures d'un chevalier légendaire de l'Ordre du Christ)",
   "cat": "romance",
   "lang": "fr",
@@ -2010,7 +2043,7 @@ window.OBRAS = [
   "id": "l119"
  },
  {
-  "n": 153,
+  "n": 156,
   "titulo": "Un continente troppo lontano - Libro 2 (Le avventure di un leggendario cavaliere dell'Ordine di Cristo)",
   "cat": "romance",
   "lang": "it",
@@ -2023,7 +2056,7 @@ window.OBRAS = [
   "id": "l129"
  },
  {
-  "n": 154,
+  "n": 157,
   "id": "l216",
   "titulo": "Un continente demasiado lejano (Las aventuras de un legendario caballero de la Orden de Cristo nº 2)",
   "cat": "romance",
@@ -2034,7 +2067,7 @@ window.OBRAS = [
   "img": "216.jpg"
  },
  {
-  "n": 155,
+  "n": 158,
   "titulo": "UMA PASSAGEM PARA A ESPERANÇA: VIAJANDO NUMA CARAVELA EM BUSCA DO CABO DAS TORMENTAS",
   "cat": "romance",
   "lang": "pt",
@@ -2049,7 +2082,7 @@ window.OBRAS = [
   "id": "l050"
  },
  {
-  "n": 156,
+  "n": 159,
   "titulo": "A PASSAGE TO HOPE - Book 3: TRAVELING ON A CARAVEL IN SEARCH OF THE CAPE OF STORMS",
   "cat": "romance",
   "lang": "en",
@@ -2066,7 +2099,7 @@ window.OBRAS = [
   "id": "l083"
  },
  {
-  "n": 157,
+  "n": 160,
   "titulo": "UN PASAJE HACIA LA ESPERANZA - Libro 3 de la serie Las Aventuras de un Caballero Legendario de la Orden de Cristo",
   "cat": "romance",
   "lang": "es",
@@ -2080,7 +2113,7 @@ window.OBRAS = [
   "id": "l094"
  },
  {
-  "n": 158,
+  "n": 161,
   "titulo": "EINE PASSAGE ZUR HOFFNUNG - Band 3 (Die Abenteuer eines legendären Ritters des Christusordens)",
   "cat": "romance",
   "lang": "de",
@@ -2094,7 +2127,7 @@ window.OBRAS = [
   "id": "l100"
  },
  {
-  "n": 159,
+  "n": 162,
   "titulo": "UN PASSAGE VERS L'ESPOIR - TOME 3 (LES AVENTURES D'UN CHEVALIER LÉGENDAIRE DE L'ORDRE DU CHRIST)",
   "cat": "romance",
   "lang": "fr",
@@ -2107,7 +2140,7 @@ window.OBRAS = [
   "id": "l113"
  },
  {
-  "n": 160,
+  "n": 163,
   "titulo": "Un passaggio verso la speranza - Libro 3 (Le avventure di un leggendario cavaliere dell'Ordine di Cristo)",
   "cat": "romance",
   "lang": "it",
@@ -2120,7 +2153,7 @@ window.OBRAS = [
   "id": "l130"
  },
  {
-  "n": 161,
+  "n": 164,
   "titulo": "A ROTA DO CABO PARA O MAR DOS BÁRBAROS: VIAJANDO NUMA NAU EM BUSCA DA TERRA DAS ESPECIARIAS",
   "cat": "romance",
   "lang": "pt",
@@ -2135,7 +2168,7 @@ window.OBRAS = [
   "id": "l054"
  },
  {
-  "n": 162,
+  "n": 165,
   "titulo": "THE CAPE ROUTE TO THE SEA OF THE BARBARIANS - BOOK 4: TRAVELING ON A VESSEL IN SEARCH OF THE LAND OF SPICES",
   "cat": "romance",
   "lang": "en",
@@ -2152,7 +2185,7 @@ window.OBRAS = [
   "id": "l084"
  },
  {
-  "n": 163,
+  "n": 166,
   "titulo": "LA RUTA DEL CABO HACIA EL MAR DE LOS BÁRBAROS – Libro 4 de la serie Las Aventuras de un Caballero Legendario de la Orden de Cristo",
   "cat": "romance",
   "lang": "es",
@@ -2166,7 +2199,7 @@ window.OBRAS = [
   "id": "l093"
  },
  {
-  "n": 164,
+  "n": 167,
   "titulo": "Die Kap-Route zum Meer der Barbaren – Band 4 (Die Abenteuer eines legendären Ritters des Christusordens)",
   "cat": "romance",
   "lang": "de",
@@ -2180,7 +2213,7 @@ window.OBRAS = [
   "id": "l101"
  },
  {
-  "n": 165,
+  "n": 168,
   "titulo": "La rotta del Capo verso il mare dei Barbari – Libro 4 (Le avventure di un leggendario cavaliere dell'Ordine di Cristo)",
   "cat": "romance",
   "lang": "it",
@@ -2193,7 +2226,7 @@ window.OBRAS = [
   "id": "l131"
  },
  {
-  "n": 166,
+  "n": 169,
   "titulo": "La route du Cap vers la mer des Barbares – Tome 4 (Les aventures d'un chevalier légendaire de l'Ordre du Christ)",
   "cat": "romance",
   "lang": "fr",
@@ -2206,7 +2239,7 @@ window.OBRAS = [
   "id": "l118"
  },
  {
-  "n": 167,
+  "n": 170,
   "titulo": "RUMO À TERRA DE VERA CRUZ: VIAJANDO NUMA NAU: EM BUSCA DO PARAISO DESCONHECIDO",
   "cat": "romance",
   "lang": "pt",
@@ -2221,7 +2254,7 @@ window.OBRAS = [
   "id": "l055"
  },
  {
-  "n": 168,
+  "n": 171,
   "titulo": "TOWARD THE LAND OF VERA CRUZ AND THE EAST - Book 5: TRAVELING ON A VESSEL IN SEARCH OF A PARADISE UNKNOWN",
   "cat": "romance",
   "lang": "en",
@@ -2238,7 +2271,7 @@ window.OBRAS = [
   "id": "l085"
  },
  {
-  "n": 169,
+  "n": 172,
   "titulo": "ZUM LAND VERA CRUZ UND IN DEN OSTEN - BAND 5 (Die Abenteuer eines legendären Ritters des Christusordens)",
   "cat": "romance",
   "lang": "de",
@@ -2252,7 +2285,7 @@ window.OBRAS = [
   "id": "l120"
  },
  {
-  "n": 170,
+  "n": 173,
   "titulo": "VERS LA TERRE DE VERA CRUZ ET L'ORIENT - TOME 5 (Les aventures d'un chevalier légendaire de l'Ordre du Christ)",
   "cat": "romance",
   "lang": "fr",
@@ -2265,7 +2298,7 @@ window.OBRAS = [
   "id": "l121"
  },
  {
-  "n": 171,
+  "n": 174,
   "titulo": "Verso la terra di Vera Cruz e l'Oriente - Libro 5 (Le avventure di un leggendario cavaliere dell'Ordine di Cristo)",
   "cat": "romance",
   "lang": "it",
@@ -2278,7 +2311,7 @@ window.OBRAS = [
   "id": "l122"
  },
  {
-  "n": 172,
+  "n": 175,
   "titulo": "OS NÁUFRAGOS QUE VIERAM DE LONGE PELO MAR AZUL E LARGO: A SAGA DE CARAMURU, PARAGUAÇÚ E BOCAETABA",
   "cat": "romance",
   "lang": "pt",
@@ -2294,7 +2327,7 @@ window.OBRAS = [
   "destaque": true
  },
  {
-  "n": 173,
+  "n": 176,
   "id": "l217",
   "titulo": "THE CASTAWAYS WHO CAME FROM FAR ACROSS THE WIDE BLUE SEA: The Saga of Caramuru, Paraguaçu and Bocaetaba",
   "cat": "romance",
@@ -2305,7 +2338,7 @@ window.OBRAS = [
   "img": "217.jpg"
  },
  {
-  "n": 174,
+  "n": 177,
   "id": "l218",
   "titulo": "Die Schiffbrüchigen, die von weit her über das weite blaue Meer kamen",
   "cat": "romance",
@@ -2316,7 +2349,7 @@ window.OBRAS = [
   "img": "218.jpg"
  },
  {
-  "n": 175,
+  "n": 178,
   "id": "l219",
   "titulo": "Los náufragos que llegaron de muy lejos a través del ancho mar azul",
   "cat": "romance",
@@ -2327,7 +2360,7 @@ window.OBRAS = [
   "img": "219.jpg"
  },
  {
-  "n": 176,
+  "n": 179,
   "titulo": "A ILHA DESERTA RODEADA DE PERIGOS: As Aventuras de um Arqueólogo do Mar",
   "cat": "romance",
   "lang": "pt",
@@ -2343,7 +2376,7 @@ window.OBRAS = [
   "destaque": true
  },
  {
-  "n": 177,
+  "n": 180,
   "titulo": "THE DESERT ISLAND SURROUNDED BY DANGERS: The Adventures of a Marine Archaeologist",
   "cat": "romance",
   "lang": "en",
@@ -2357,7 +2390,7 @@ window.OBRAS = [
   "id": "l108"
  },
  {
-  "n": 178,
+  "n": 181,
   "titulo": "LA ISLA DESIERTA RODEADA DE PELIGROS",
   "cat": "romance",
   "lang": "es",
@@ -2370,7 +2403,7 @@ window.OBRAS = [
   "id": "l109"
  },
  {
-  "n": 179,
+  "n": 182,
   "titulo": "DIE EINSAME INSEL UMGEBEN VON GEFAHREN",
   "cat": "romance",
   "lang": "de",
@@ -2383,7 +2416,7 @@ window.OBRAS = [
   "id": "l110"
  },
  {
-  "n": 180,
+  "n": 183,
   "titulo": "L'isola deserta circondata dai pericoli",
   "cat": "romance",
   "lang": "it",
@@ -2396,7 +2429,7 @@ window.OBRAS = [
   "id": "l125"
  },
  {
-  "n": 181,
+  "n": 184,
   "titulo": "L'ÎLE DÉSERTE ENTOURÉE DE DANGERS",
   "cat": "romance",
   "lang": "fr",
@@ -2409,7 +2442,7 @@ window.OBRAS = [
   "id": "l117"
  },
  {
-  "n": 182,
+  "n": 185,
   "titulo": "A SAGA DE UM VIKING ALÉM DO MAR NÓRDICO",
   "cat": "romance",
   "lang": "pt",
@@ -2425,7 +2458,7 @@ window.OBRAS = [
   "coautoria": "Carolina Cesar Martins da Silva"
  },
  {
-  "n": 183,
+  "n": 186,
   "titulo": "THE SAGA OF A VIKING BEYOND THE NORSE SEA",
   "cat": "romance",
   "lang": "en",
@@ -2442,7 +2475,7 @@ window.OBRAS = [
   "coautoria": "Carolina Cesar Martins da Silva"
  },
  {
-  "n": 184,
+  "n": 187,
   "titulo": "UM HOMEM DO MAR VIVENDO ENTRE OS NATIVOS DO LAGO SLOCAN",
   "cat": "romance",
   "lang": "pt",
@@ -2458,7 +2491,7 @@ window.OBRAS = [
   "destaque": true
  },
  {
-  "n": 185,
+  "n": 188,
   "id": "l160",
   "titulo": "A Man of the Sea Living Among the Natives of Slocan Lake",
   "cat": "romance",
@@ -2469,7 +2502,7 @@ window.OBRAS = [
   "img": "160.jpg"
  },
  {
-  "n": 186,
+  "n": 189,
   "id": "l220",
   "titulo": "Un hombre de mar viviendo entre los nativos del lago Slocan",
   "cat": "romance",
@@ -2480,7 +2513,7 @@ window.OBRAS = [
   "img": "220.jpg"
  },
  {
-  "n": 187,
+  "n": 190,
   "id": "l221",
   "titulo": "Ein Mann des Meeres unter den Ureinwohnern des Slocan-Sees",
   "cat": "romance",
@@ -2491,7 +2524,7 @@ window.OBRAS = [
   "img": "221.jpg"
  },
  {
-  "n": 188,
+  "n": 191,
   "id": "l222",
   "titulo": "Un uomo di mare che vive tra i nativi del lago Slocan",
   "cat": "romance",
@@ -2502,7 +2535,7 @@ window.OBRAS = [
   "img": "222.jpg"
  },
  {
-  "n": 189,
+  "n": 192,
   "titulo": "FEITOS MAIS NOTÁVEIS DE UM ESTUDANTE BOÊMIO MUNDO AFORA – Volume 1",
   "cat": "romance",
   "lang": "pt",
@@ -2518,7 +2551,7 @@ window.OBRAS = [
   "id": "l062"
  },
  {
-  "n": 190,
+  "n": 193,
   "titulo": "THE MOST NOTABLE FEATS OF A BOHEMIAN STUDENT ACROSS THE WORLD – Volume 1: FEATS ALONG THE ROUTE: COFFEE VALLEY–RIO DE JANEIRO–PARIS–BEIRUT–CAIRO–PARIS",
   "cat": "romance",
   "lang": "en",
@@ -2535,7 +2568,7 @@ window.OBRAS = [
   "id": "l086"
  },
  {
-  "n": 191,
+  "n": 194,
   "titulo": "LAS HAZAÑAS MÁS NOTABLES DE UN ESTUDIANTE BOHEMIO POR EL MUNDO - Volumen 1",
   "cat": "romance",
   "lang": "es",
@@ -2548,7 +2581,7 @@ window.OBRAS = [
   "id": "l092"
  },
  {
-  "n": 192,
+  "n": 195,
   "titulo": "Le gesta più notevoli di uno studente bohémien in giro per il mondo – Volume 1 (Le gesta più notevoli di uno studente bohémien intorno al mondo)",
   "cat": "romance",
   "lang": "it",
@@ -2561,7 +2594,7 @@ window.OBRAS = [
   "id": "l123"
  },
  {
-  "n": 193,
+  "n": 196,
   "titulo": "DIE BEMERKENSWERTESTEN ABENTEUER EINES BÖHMISCHEN STUDENTEN RUND UM DIE WELT – Band 1 (DIE BEMERKENSWERTESTEN ABENTEUER EINES BÖHMISCHEN STUDENTEN IN ALLER WELT) Série: Die Bemerkenswertesten Abenteuer Eines Böhmischen Studenten In Aller Welt (Livro 1)",
   "cat": "romance",
   "lang": "de",
@@ -2574,7 +2607,7 @@ window.OBRAS = [
   "id": "l106"
  },
  {
-  "n": 194,
+  "n": 197,
   "titulo": "LES EXPLOITS LES PLUS REMARQUABLES D'UN ÉTUDIANT BOHÉMIEN À TRAVERS LE MONDE – TOME 1",
   "cat": "romance",
   "lang": "fr",
@@ -2587,7 +2620,7 @@ window.OBRAS = [
   "id": "l112"
  },
  {
-  "n": 195,
+  "n": 198,
   "titulo": "FEITOS MAIS NOTÁVEIS DE UM ESTUDANTE BOÊMIO MUNDO AFORA – Volume 2",
   "cat": "romance",
   "lang": "pt",
@@ -2603,7 +2636,7 @@ window.OBRAS = [
   "id": "l065"
  },
  {
-  "n": 196,
+  "n": 199,
   "titulo": "THE MOST NOTABLE FEATS OF A BOHEMIAN STUDENT ACROSS THE WORLD – Volume 2: FEATS ALONG THE ROUTE: PARIS-CONSTANTINOPLE-TSARITSYN-CONSTANTINOPLE-PARIS",
   "cat": "romance",
   "lang": "en",
@@ -2620,7 +2653,7 @@ window.OBRAS = [
   "id": "l090"
  },
  {
-  "n": 197,
+  "n": 200,
   "titulo": "LAS HAZAÑAS MÁS NOTABLES DE UN ESTUDIANTE BOHEMIO POR EL MUNDO - Volumen 2",
   "cat": "romance",
   "lang": "es",
@@ -2633,7 +2666,7 @@ window.OBRAS = [
   "id": "l091"
  },
  {
-  "n": 198,
+  "n": 201,
   "titulo": "DIE BEMERKENSWERTESTEN ABENTEUER EINES BÖHMISCHEN STUDENTEN IN ALLER WELT - Band 2: Eskapaden entlang der Route: Paris-Konstantinopel-Zarizyn-Konstantinopel-Paris Série: Die Bemerkenswertesten Abenteuer Eines Böhmischen Studenten In Aller Welt (Livro 2)",
   "cat": "romance",
   "lang": "de",
@@ -2646,7 +2679,7 @@ window.OBRAS = [
   "id": "l104"
  },
  {
-  "n": 199,
+  "n": 202,
   "titulo": "Le gesta più notevoli di uno studente bohémien intorno al mondo - Volume 2",
   "cat": "romance",
   "lang": "it",
@@ -2659,7 +2692,7 @@ window.OBRAS = [
   "id": "l124"
  },
  {
-  "n": 200,
+  "n": 203,
   "titulo": "LES EXPLOITS LES PLUS REMARQUABLES D'UN ÉTUDIANT BOHÉMIEN À TRAVERS LE MONDE - TOME 2",
   "cat": "romance",
   "lang": "fr",
@@ -2672,7 +2705,7 @@ window.OBRAS = [
   "id": "l111"
  },
  {
-  "n": 201,
+  "n": 204,
   "titulo": "VOANDO NO INFERNO: UM PILOTO NOS BRAÇOS DO INIMIGO",
   "cat": "romance",
   "lang": "pt",
@@ -2687,7 +2720,7 @@ window.OBRAS = [
   "id": "l068"
  },
  {
-  "n": 202,
+  "n": 205,
   "titulo": "O CAVALEIRO CRUZADO DO CERCO AOS MOUROS",
   "cat": "romance",
   "lang": "pt",
@@ -2702,7 +2735,7 @@ window.OBRAS = [
   "id": "l071"
  },
  {
-  "n": 203,
+  "n": 206,
   "titulo": "OS SOBREVIVENTES DO MAR SEM FIM: De repente algo trágico em alto-mar",
   "cat": "romance",
   "lang": "pt",
@@ -2717,7 +2750,7 @@ window.OBRAS = [
   "id": "l076"
  },
  {
-  "n": 204,
+  "n": 207,
   "titulo": "The Survivors of the Endless Sea: Suddenly Something Tragic on the High Seas",
   "cat": "romance",
   "lang": "en",
@@ -2730,7 +2763,7 @@ window.OBRAS = [
   "id": "l136"
  },
  {
-  "n": 205,
+  "n": 208,
   "id": "l223",
   "titulo": "Les survivants de la mer sans fin",
   "cat": "romance",
@@ -2741,7 +2774,7 @@ window.OBRAS = [
   "img": "223.jpg"
  },
  {
-  "n": 206,
+  "n": 209,
   "id": "l224",
   "titulo": "Die Überlebenden des endlosen Meeres",
   "cat": "romance",
@@ -2752,7 +2785,7 @@ window.OBRAS = [
   "img": "224.jpg"
  },
  {
-  "n": 207,
+  "n": 210,
   "id": "l225",
   "titulo": "I sopravvissuti del mare senza fine",
   "cat": "romance",
@@ -2763,7 +2796,7 @@ window.OBRAS = [
   "img": "225.jpg"
  },
  {
-  "n": 208,
+  "n": 211,
   "titulo": "A FUGA DO LOBO SOLITÁRIO",
   "cat": "romance",
   "lang": "pt",
@@ -2777,7 +2810,7 @@ window.OBRAS = [
   "destaque": true
  },
  {
-  "n": 209,
+  "n": 212,
   "titulo": "THE LONE WOLF'S ESCAPE",
   "cat": "romance",
   "lang": "en",
@@ -2790,7 +2823,7 @@ window.OBRAS = [
   "id": "l149"
  },
  {
-  "n": 210,
+  "n": 213,
   "id": "l226",
   "titulo": "La fuga del lobo solitario",
   "cat": "romance",
@@ -2801,7 +2834,7 @@ window.OBRAS = [
   "img": "226.jpg"
  },
  {
-  "n": 211,
+  "n": 214,
   "id": "l227",
   "titulo": "L'Évasion du loup solitaire",
   "cat": "romance",
@@ -2812,7 +2845,7 @@ window.OBRAS = [
   "img": "227.jpg"
  },
  {
-  "n": 212,
+  "n": 215,
   "id": "l228",
   "titulo": "Die Flucht des einsamen Wolfs",
   "cat": "romance",
@@ -2823,7 +2856,7 @@ window.OBRAS = [
   "img": "228.jpg"
  },
  {
-  "n": 213,
+  "n": 216,
   "id": "l229",
   "titulo": "La fuga del lupo solitario",
   "cat": "romance",
@@ -2834,7 +2867,7 @@ window.OBRAS = [
   "img": "229.jpg"
  },
  {
-  "n": 214,
+  "n": 217,
   "titulo": "A ÉPOCA DE BUENO MACHADO, DANÇARINO E CABARETIER: VIAGEM PELO TEMPO NA BELLE ÉPOQUE CARIOCA",
   "cat": "cronica",
   "lang": "pt",
@@ -2851,7 +2884,7 @@ window.OBRAS = [
   "versao": "Sem imagens"
  },
  {
-  "n": 215,
+  "n": 218,
   "titulo": "A ÉPOCA DE BUENO MACHADO, DANÇARINO E CABARETIER: VIAGEM PELO TEMPO NA BELLE ÉPOQUE CARIOCA",
   "cat": "cronica",
   "lang": "pt",
@@ -2866,7 +2899,7 @@ window.OBRAS = [
   "versao": "Com imagens"
  },
  {
-  "n": 216,
+  "n": 219,
   "titulo": "POESIAS REUNIDAS DE UM POETA EVENTUAL",
   "cat": "poesia",
   "lang": "pt",
@@ -2882,7 +2915,7 @@ window.OBRAS = [
   "destaque": true
  },
  {
-  "n": 217,
+  "n": 220,
   "id": "l155",
   "titulo": "Collected Poems of an Occasional Poet",
   "cat": "poesia",
@@ -2893,7 +2926,7 @@ window.OBRAS = [
   "img": "155.jpg"
  },
  {
-  "n": 218,
+  "n": 221,
   "id": "l230",
   "titulo": "Poésies réunies d'un poète occasionnel",
   "cat": "poesia",
@@ -2904,7 +2937,7 @@ window.OBRAS = [
   "img": "230.jpg"
  },
  {
-  "n": 219,
+  "n": 222,
   "id": "l231",
   "titulo": "Poesie riunite di un poeta occasionale",
   "cat": "poesia",
@@ -2915,7 +2948,7 @@ window.OBRAS = [
   "img": "231.jpg"
  },
  {
-  "n": 220,
+  "n": 223,
   "id": "l232",
   "titulo": "Gesammelte Gedichte eines Gelegenheitsdichters",
   "cat": "poesia",
@@ -2926,7 +2959,7 @@ window.OBRAS = [
   "img": "232.jpg"
  },
  {
-  "n": 221,
+  "n": 224,
   "id": "l233",
   "titulo": "Poesías reunidas de un poeta ocasional",
   "cat": "poesia",
@@ -2937,7 +2970,7 @@ window.OBRAS = [
   "img": "233.jpg"
  },
  {
-  "n": 222,
+  "n": 225,
   "titulo": "OS MAIS FAMOSOS ATORES DE HOLLYWOOD – 1940 A 1960 – PARTE 1",
   "cat": "biografia",
   "lang": "pt",
@@ -2953,7 +2986,7 @@ window.OBRAS = [
   "id": "l042"
  },
  {
-  "n": 223,
+  "n": 226,
   "titulo": "OS MAIS FAMOSOS ATORES DE HOLLYWOOD – 1940 A 1960 – PARTE 2",
   "cat": "biografia",
   "lang": "pt",
@@ -2967,7 +3000,7 @@ window.OBRAS = [
   "id": "l043"
  },
  {
-  "n": 224,
+  "n": 227,
   "titulo": "OS MAIS FAMOSOS ATORES DE HOLLYWOOD – 1940 A 1960 – PARTE 3",
   "cat": "biografia",
   "lang": "pt",
@@ -2983,7 +3016,7 @@ window.OBRAS = [
   "id": "l067"
  },
  {
-  "n": 225,
+  "n": 228,
   "titulo": "OS MAIS FAMOSOS ATORES DE HOLLYWOOD – 1940 A 1960 – PARTE 4",
   "cat": "biografia",
   "lang": "pt",
@@ -2999,7 +3032,7 @@ window.OBRAS = [
   "id": "l079"
  },
  {
-  "n": 226,
+  "n": 229,
   "titulo": "The Most Famous Hollywood Actors: 1940 to 1960 – Part 4",
   "cat": "biografia",
   "lang": "en",
@@ -3011,7 +3044,7 @@ window.OBRAS = [
   "id": "l138"
  },
  {
-  "n": 227,
+  "n": 230,
   "titulo": "AS MAIS FAMOSAS ATRIZES DE HOLLYWOOD – 1940 A 1960 – PARTE 1",
   "cat": "biografia",
   "lang": "pt",
@@ -3026,7 +3059,7 @@ window.OBRAS = [
   "id": "l052"
  },
  {
-  "n": 228,
+  "n": 231,
   "titulo": "AS MAIS FAMOSAS ATRIZES DE HOLLYWOOD – 1940 A 1960 – PARTE 2",
   "cat": "biografia",
   "lang": "pt",
@@ -3041,7 +3074,7 @@ window.OBRAS = [
   "id": "l058"
  },
  {
-  "n": 229,
+  "n": 232,
   "titulo": "AS MAIS FAMOSAS ATRIZES DE HOLLYWOOD – 1940 A 1960 – PARTE 3",
   "cat": "biografia",
   "lang": "pt",
@@ -3057,7 +3090,7 @@ window.OBRAS = [
   "id": "l066"
  },
  {
-  "n": 230,
+  "n": 233,
   "titulo": "AS MAIS FAMOSAS ATRIZES DE HOLLYWOOD – 1940 A 1960 – PARTE 4",
   "cat": "biografia",
   "lang": "pt",
@@ -3073,7 +3106,7 @@ window.OBRAS = [
   "id": "l072"
  },
  {
-  "n": 231,
+  "n": 234,
   "titulo": "OS MAIS FAMOSOS ATORES E ATRIZES ASIÁTICOS DA ATUALIDADE – PARTE 1: Atores Sul-Coreanos, Chineses, Japoneses e outros",
   "cat": "biografia",
   "lang": "pt",
@@ -3089,7 +3122,7 @@ window.OBRAS = [
   "coautoria": "Carolina Cesar Martins da Silva"
  },
  {
-  "n": 232,
+  "n": 235,
   "titulo": "OS MAIS FAMOSOS ATORES E ATRIZES ASIÁTICOS DA ATUALIDADE – PARTE 2:",
   "cat": "biografia",
   "lang": "pt",
@@ -3105,7 +3138,7 @@ window.OBRAS = [
   "coautoria": "Carolina Cesar Martins da Silva"
  },
  {
-  "n": 233,
+  "n": 236,
   "titulo": "OS MAIS FAMOSOS ATORES E ATRIZES ASIÁTICOS DA ATUALIDADE – PARTE 3:",
   "cat": "biografia",
   "lang": "pt",
